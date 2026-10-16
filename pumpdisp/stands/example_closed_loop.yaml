@@ -1,0 +1,63 @@
+name: Example closed loop
+acceptance_grade: "2B"
+display_flow_unit: gpm
+display_head_unit: ft
+display_power_unit: hp
+display_pressure_unit: psi
+rated_speed_rpm: 1780
+rated_flow: 400
+rated_head: 120
+rated_power: 35
+rated_efficiency_pct: 72
+rated_flow_unit: gpm
+rated_head_unit: ft
+rated_power_unit: hp
+specific_gravity: 1.0
+barometric_psia: 14.696
+suction:
+  inside_diameter: 6.0
+  diameter_unit: in
+  length: 4.0
+  length_unit: ft
+  fitting_k: 0.5
+  darcy_f: 0.018
+  elevation: 0.0
+  elevation_unit: ft
+discharge:
+  inside_diameter: 4.0
+  diameter_unit: in
+  length: 6.0
+  length_unit: ft
+  fitting_k: 0.8
+  darcy_f: 0.018
+  elevation: 1.5
+  elevation_unit: ft
+channels:
+  - logical: suction_pressure
+    aliases: [suction_p, ps, p_suct, suction, inlet_pressure, p1]
+    unit: psi
+    gauge_type: gauge
+  - logical: discharge_pressure
+    aliases: [discharge_p, pd, p_disch, discharge, outlet_pressure, p2]
+    unit: psi
+    gauge_type: gauge
+  - logical: flow
+    aliases: [q, flowrate, flow_rate, gpm, q_gpm]
+    unit: gpm
+  - logical: speed
+    aliases: [rpm, n, speed_rpm, shaft_speed]
+    unit: rpm
+  - logical: power
+    aliases: [kw, bhp, shaft_power, p_shaft, watts]
+    unit: hp
+  - logical: torque
+    aliases: [tq, shaft_torque]
+    unit: ft-lb
+  - logical: temperature
+    aliases: [temp, t_water, fluid_temp, suction_temp]
+    unit: F
+metadata_aliases:
+  serial: [serial, serial_number, pump_serial, sn]
+  model: [model, pump_model, size]
+  customer: [customer, sold_to, end_user]
+  so_number: [so, so_number, sales_order, job]
