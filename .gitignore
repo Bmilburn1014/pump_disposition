@@ -1,0 +1,6 @@
+*.pyc
+*.tdms
+*.tdms_index
+*.png
+*.pdf
+.pump_test_pass_figs/*.png
