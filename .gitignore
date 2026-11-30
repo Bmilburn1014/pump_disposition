@@ -4,3 +4,6 @@
 *.png
 *.pdf
 .pump_test_pass_figs/*.png
+*.xlsx
+*.xlsm
+8.xls
